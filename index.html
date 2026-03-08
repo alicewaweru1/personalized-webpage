@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Personalized Webpage</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+<div class="bg-white p-6 rounded shadow w-96">
+
+<h1 class="text-xl font-bold mb-4 text-center">
+Personalized Webpage
+</h1>
+
+<!-- User Form -->
+
+<form id="form">
+
+<input
+type="text"
+id="name"
+placeholder="Enter your name"
+class="border p-2 w-full mb-3"
+required
+>
+
+<input
+type="number"
+id="age"
+placeholder="Enter your age"
+class="border p-2 w-full mb-3"
+required
+>
+
+<button
+class="bg-blue-500 text-white w-full p-2 rounded"
+type="submit">
+Submit
+</button>
+
+</form>
+
+<!-- Results -->
+
+<div class="mt-4">
+
+<p id="greeting"></p>
+
+<p id="months"></p>
+
+<p id="message"></p>
+
+</div>
+
+<!-- Motivational Quotes -->
+
+<ul id="quotes" class="mt-4"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
